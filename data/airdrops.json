@@ -1,15 +1,5 @@
 [
   {
-    "source": "CoinTelegraph",
-    "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-    "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-    "source": "CoinTelegraph",
-    "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-    "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
     "source": "CryptoPotato",
     "title": "Vitalik Buterin: Glamsterdam Will Help Ethereum Handle PQAI Signature Costs",
     "url": "https://cryptopotato.com/vitalik-buterin-glamsterdam-will-help-ethereum-handle-pqai-signature-costs/"
@@ -28,5 +18,10 @@
     "source": "CryptoSlate",
     "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
     "url": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle/"
+  },
+  {
+    "source": "NewsBTC",
+    "title": "Hyperliquid (HYPE): 21Shares\u2019 $50.8M Position Is 56% Staked",
+    "url": "https://www.newsbtc.com/crypto-news/21shares-hyperliquid-hype-holdings/"
   }
 ]
