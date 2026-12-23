@@ -1,13 +1,23 @@
 [
   {
+    "source": "CoinTelegraph",
+    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+    "source": "CoinTelegraph",
+    "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+    "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
     "source": "CryptoPotato",
     "title": "OKX and GCSA Clash Over Exchange Security After 10 More Vulnerabilities Surface",
     "url": "https://cryptopotato.com/okx-and-gcsa-clash-over-exchange-security-after-10-more-vulnerabilities-surface/"
   },
   {
     "source": "CryptoSlate",
-    "title": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play",
-    "url": "https://cryptoslate.com/cardano-founding-entity-exits-voting-role-putting-nearly-554-million-ada-in-voting-power-in-play/"
+    "title": "SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price",
+    "url": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/"
   },
   {
     "source": "NewsBTC",
@@ -18,10 +28,5 @@
     "source": "NewsBTC",
     "title": "Altcoin Selloff Warning After 204% Jump in Deposit Address Count",
     "url": "https://www.newsbtc.com/altcoin-news/altcoin-sell-off-exchange-deposit-addresses/"
-  },
-  {
-    "source": "NewsBTC",
-    "title": "Can Solana Grow Its $4.57 Billion RWA Market to $50 Billion in 2027?",
-    "url": "https://www.newsbtc.com/news/solana/solana-rwa-market-50-billion-2027/"
   }
 ]
