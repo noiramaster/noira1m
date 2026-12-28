@@ -1,13 +1,23 @@
 [
   {
     "source": "CoinTelegraph",
+    "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+    "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+    "source": "CoinTelegraph",
     "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
     "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-    "source": "CoinTelegraph",
-    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "source": "CryptoPotato",
+    "title": "XRPL Lending Network Introduces Credit Market Infrastructure Amid Growing Institutional Activity on the XRP Ledger",
+    "url": "https://cryptopotato.com/xrpl-lending-network-introduces-credit-market-infrastructure-amid-growing-institutional-activity-on-the-xrp-ledger/"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "BREAKING: Bitcoin Drops Again as US Launches \u2018Precision Strike Against Cuba\u2019",
+    "url": "https://cryptopotato.com/breaking-bitcoin-drops-again-as-us-launches-precision-strike-against-cuba/"
   },
   {
     "source": "CryptoPotato",
@@ -16,22 +26,12 @@
   },
   {
     "source": "CryptoSlate",
+    "title": "Ripple\u2019s RLUSD stablecoin success is increasingly happening outside the XRP Ledger",
+    "url": "https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/"
+  },
+  {
+    "source": "CryptoSlate",
     "title": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%",
     "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/"
-  },
-  {
-    "source": "CryptoSlate",
-    "title": "Cardano\u2019s proposed 7% staking margin could cut one pool\u2019s fees and raise another\u2019s",
-    "url": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/"
-  },
-  {
-    "source": "CryptoSlate",
-    "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
-    "url": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/"
-  },
-  {
-    "source": "NewsBTC",
-    "title": "Solana Price Reclaims $60. Longs Still Take 70% of Liquidations",
-    "url": "https://www.newsbtc.com/news/solana/solana-price-futures-long-short-ratio/"
   }
 ]
