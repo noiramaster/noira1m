@@ -1,13 +1,23 @@
 [
   {
     "source": "CoinTelegraph",
+    "title": "Lido plans January governance vote for post-quantum staking transition",
+    "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+    "source": "CoinTelegraph",
     "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
     "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-    "source": "CoinTelegraph",
-    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "source": "CryptoPotato",
+    "title": "Minotaurus Outlines MTAUR Tokenomics and Supply Distribution",
+    "url": "https://cryptopotato.com/minotaurus-outlines-mtaur-tokenomics-and-supply-distribution/"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "Why This XRPL Validator Is Facing Calls for an Ethics Review",
+    "url": "https://cryptopotato.com/why-this-xrpl-validator-is-facing-calls-for-an-ethics-review/"
   },
   {
     "source": "CryptoPotato",
@@ -20,8 +30,13 @@
     "url": "https://cryptopotato.com/bitmine-spends-27m-on-stock-buybacks-but-halts-ethereum-purchases/"
   },
   {
-    "source": "CryptoPotato",
-    "title": "XRPL Lending Network Introduces Credit Market Infrastructure Amid Growing Institutional Activity on the XRP Ledger",
-    "url": "https://cryptopotato.com/xrpl-lending-network-introduces-credit-market-infrastructure-amid-growing-institutional-activity-on-the-xrp-ledger/"
+    "source": "CryptoSlate",
+    "title": "Crypto lending\u2019s $53 billion market is creating new ways for projects to finance development",
+    "url": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development/"
+  },
+  {
+    "source": "NewsBTC",
+    "title": "Zcash Bulls Want $900. Last Time This Signal Flashed, ZEC Crashed 29%",
+    "url": "https://www.newsbtc.com/altcoin-news/zcash-vote-50000-zec/"
   }
 ]
